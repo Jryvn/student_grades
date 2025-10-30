@@ -1,0 +1,14 @@
+D:\codeky_projects\student_grades\bin\Debug\net9.0\student_grades.exe
+D:\codeky_projects\student_grades\bin\Debug\net9.0\student_grades.deps.json
+D:\codeky_projects\student_grades\bin\Debug\net9.0\student_grades.runtimeconfig.json
+D:\codeky_projects\student_grades\bin\Debug\net9.0\student_grades.dll
+D:\codeky_projects\student_grades\bin\Debug\net9.0\student_grades.pdb
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.GeneratedMSBuildEditorConfig.editorconfig
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.AssemblyInfoInputs.cache
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.AssemblyInfo.cs
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.csproj.CoreCompileInputs.cache
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.dll
+D:\codeky_projects\student_grades\obj\Debug\net9.0\refint\student_grades.dll
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.pdb
+D:\codeky_projects\student_grades\obj\Debug\net9.0\student_grades.genruntimeconfig.cache
+D:\codeky_projects\student_grades\obj\Debug\net9.0\ref\student_grades.dll
